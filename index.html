@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Tasks</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="photo_5408832649104663019_w.jpg">
+</head>
+<body>
+  <main class="board">
+    <header class="topbar">
+      <h1 class="mobile-title">My Tasks</h1>
+
+      <form class="add-box" id="addForm">
+        <input id="taskInput" type="text" placeholder="Add new task" autocomplete="off" />
+        <button type="submit" class="chevron-btn" aria-label="Добавить"></button>
+      </form>
+      <div class="menu-wrap">
+        <button type="button" class="menu-icon" id="menuBtn" aria-label="Меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="dropdown" id="dropdownMenu">
+  <button type="button" id="completeAllBtn">Выполнить все</button>
+  <button type="button" id="clearDoneBtn">Удалить выполненные</button>
+</div>
+      </div>
+    </header>
+
+    <section class="task-grid" id="activeList"></section>
+    <section class="completed-wrap">
+      <h2>Completed</h2>
+      <div class="task-grid" id="doneList"></div>
+    </section>
+    <button type="button" class="fab" id="fabBtn" aria-label="Новая задача">+</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
